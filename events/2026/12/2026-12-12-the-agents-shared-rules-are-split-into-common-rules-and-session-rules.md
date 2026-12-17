@@ -3,7 +3,7 @@ id: 2026-12-12-the-agents-shared-rules-are-split-into-common-rules-and-session-r
 type: decision
 date: 2026-12-12 12:40
 matters: way-of-working
-parents:
+parents: 2026-12-11-an-automatic-renewal-of-the-gateway-pins-passes-three-reviewers-the-program-file-for-alfa-4-is-published-and-the-tables-limit-for-kimi-rises
 by: founder, Claude (Opus 5.5, Coordinator session); published by kronikarz (Claude, automat) under the rule of 12 November 2026
 sources: Research/agenci/konsolidacja/warstwy-2026-12-11/paczka-dla-marcina/ (package and ZRODLA.md); Claude/pamiec/00-pamiec-rdzen.md (decisions of 12 December 2026, 12:40 and 12:42); Research/agenci/zasady-wczytane/
 status: in-force
